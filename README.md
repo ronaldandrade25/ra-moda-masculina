@@ -40,7 +40,7 @@ const firebaseConfig = {
 > A `apiKey` do Firebase web não é segredo; a segurança vem das regras do Firestore (passo 3).
 
 ### 3. Publicar as regras do Firestore
-Console → **Firestore Database → Regras** → cole o bloco de [regras.md](regras.md) → **Publicar**.
+Console → **Firestore Database → Regras** → cole o bloco de [regras.md](regras.md), **troque `SEU-EMAIL@exemplo.com` pelo e-mail cadastrado em Authentication → Users** → **Publicar**. Só esse e-mail terá acesso de escrita/admin.
 Leitura pública para produtos/categorias/cupons/configurações; escrita e vendas só para usuário logado.
 
 ### 4. Rodar localmente
